@@ -1,0 +1,443 @@
+{
+  "input_sha256": {
+    "groundtruth": "363b9c76256c88153c2d4cbcc84efe38b8530edc5e1189164bb6be4aed42fcee",
+    "rgb": "9dc860da8ff692f3ffbb74463d160c673b362644ca5ee81a218ef2c35c18caeb",
+    "depth": "acd73a11e44f4968d5042fbc90598306fb3faf24cde68d674cc95201a25f3b88"
+  },
+  "rows": {
+    "groundtruth": 2335,
+    "rgb": 613,
+    "depth": 595
+  },
+  "native": {
+    "groundtruth_rgb": [
+      {
+        "queries": 613,
+        "tolerance_us": 1000,
+        "reference_matches": 192,
+        "match_linear": {
+          "matches": 192,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 192,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 192,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 613,
+        "tolerance_us": 2000,
+        "reference_matches": 393,
+        "match_linear": {
+          "matches": 393,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 393,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 393,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 613,
+        "tolerance_us": 5000,
+        "reference_matches": 611,
+        "match_linear": {
+          "matches": 611,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 611,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 611,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 613,
+        "tolerance_us": 10000,
+        "reference_matches": 612,
+        "match_linear": {
+          "matches": 612,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 612,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 612,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 613,
+        "tolerance_us": 20000,
+        "reference_matches": 613,
+        "match_linear": {
+          "matches": 613,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 613,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 613,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      }
+    ],
+    "groundtruth_depth": [
+      {
+        "queries": 595,
+        "tolerance_us": 1000,
+        "reference_matches": 118,
+        "match_linear": {
+          "matches": 117,
+          "missing": 1,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 1
+        },
+        "match_sorted": {
+          "matches": 117,
+          "missing": 1,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 1
+        },
+        "match": {
+          "matches": 118,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 595,
+        "tolerance_us": 2000,
+        "reference_matches": 230,
+        "match_linear": {
+          "matches": 230,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 230,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 230,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 595,
+        "tolerance_us": 5000,
+        "reference_matches": 594,
+        "match_linear": {
+          "matches": 594,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 1,
+          "disagreements": 1
+        },
+        "match_sorted": {
+          "matches": 594,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 1,
+          "disagreements": 1
+        },
+        "match": {
+          "matches": 594,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 595,
+        "tolerance_us": 10000,
+        "reference_matches": 594,
+        "match_linear": {
+          "matches": 594,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 1,
+          "disagreements": 1
+        },
+        "match_sorted": {
+          "matches": 594,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 1,
+          "disagreements": 1
+        },
+        "match": {
+          "matches": 594,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 595,
+        "tolerance_us": 20000,
+        "reference_matches": 594,
+        "match_linear": {
+          "matches": 594,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 1,
+          "disagreements": 1
+        },
+        "match_sorted": {
+          "matches": 594,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 1,
+          "disagreements": 1
+        },
+        "match": {
+          "matches": 594,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      }
+    ],
+    "depth_rgb": [
+      {
+        "queries": 613,
+        "tolerance_us": 1000,
+        "reference_matches": 0,
+        "match_linear": {
+          "matches": 0,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 0,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 0,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 613,
+        "tolerance_us": 2000,
+        "reference_matches": 1,
+        "match_linear": {
+          "matches": 1,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 1,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 1,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 613,
+        "tolerance_us": 5000,
+        "reference_matches": 90,
+        "match_linear": {
+          "matches": 90,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 90,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 90,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 613,
+        "tolerance_us": 10000,
+        "reference_matches": 206,
+        "match_linear": {
+          "matches": 206,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 206,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 206,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      },
+      {
+        "queries": 613,
+        "tolerance_us": 20000,
+        "reference_matches": 586,
+        "match_linear": {
+          "matches": 586,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match_sorted": {
+          "matches": 586,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        },
+        "match": {
+          "matches": 586,
+          "missing": 0,
+          "extra": 0,
+          "different_index": 0,
+          "disagreements": 0
+        }
+      }
+    ]
+  },
+  "controlled_shift": {
+    "queries": 234,
+    "tolerance_us": 10000,
+    "reference_matches": 234,
+    "match_linear": {
+      "matches": 224,
+      "missing": 10,
+      "extra": 0,
+      "different_index": 0,
+      "disagreements": 10
+    },
+    "match_sorted": {
+      "matches": 224,
+      "missing": 10,
+      "extra": 0,
+      "different_index": 0,
+      "disagreements": 10
+    },
+    "match": {
+      "matches": 234,
+      "missing": 0,
+      "extra": 0,
+      "different_index": 0,
+      "disagreements": 0
+    }
+  },
+  "controlled_scale_rmse_m": {
+    "analytic_rigid": 0.085594251,
+    "svd": 0.085594251,
+    "horn": 0.085594251,
+    "fixed": 0.085594251,
+    "scale_fitted": 0.0
+  }
+}
