@@ -4,11 +4,21 @@
 
 VeriSLAM is a CPU-only Python prototype for checking camera trajectory evaluation code. It tests small Python functions against known answers and compares TUM-format trajectory exports under one declared scoring protocol.
 
+![Measured TUM ground-truth camera path and two depth timestamps with matching errors](figures/timing.png)
+
+## TUM RGB-D replay
+
+On **freiburg1_desk**, two AI-written matchers each made four decisions that differed from an integer reference. A rejected boundary pair accounts for one. An incorrect choice between equally close poses accounts for three because the same tie appears at three tolerances. The exact matcher agreed on all 9,105 decisions. This experiment checks the scoring code, without estimating a trajectory from images.
+
+![Per original matcher, only depth to ground truth differs, once each at 1, 5, 10 and 20 ms. The exact matcher has zero differences.](figures/decisions.png)
+
+[Protocol and limitations](ROUND2.md) · [Measurements](results/tum_desk.json) · [Linux replay](https://github.com/sutonpo/VeriSLAM/actions/runs/51977817423) · [Local Qwen review](ROUND2.md#optional-local-qwen-review)
+
+The trajectory is an XY projection of the recorded camera positions in the [TUM RGB-D benchmark](https://doi.org/10.1109/IROS.2012.6385773), J. Sturm et al. (2012). Row numbers start at zero. To redraw both figures after fetching the text files below, install Matplotlib 3.8 or later and run `python -m validation.figures local/fr1_desk`.
+
+## Why a missed pair matters
+
 In a six-pose **synthetic** example, two AI-written timestamp matchers dropped the only inaccurate pose. Their five remaining pairs gave 0.000 m position RMSE. Honoring the inclusive time limit retained all six and gave 0.134 m. [Inspect the recorded pairs](results/impact.json) or replay them below.
-
-## New in v0.2 · TUM RGB-D replay
-
-Two AI-written matchers disagreed with a separate integer reference on two distinct depth timestamps in **freiburg1_desk**. One fell exactly on the tolerance boundary. One was equidistant from two poses. The exact matcher agreed with the reference across all 15 stream/tolerance combinations. Most combinations produced no differences. [Protocol and limitations](ROUND2.md) · [Full measurements](results/tum_desk.json)
 
 ## Quick start
 

@@ -50,7 +50,22 @@ Both local replays used Windows with Python 3.11 / NumPy 1.26.4 and Python 3.12 
 
 No Qwen result is included. An optional data-only runner asks a locally installed Qwen model to choose a neighbor from four reference times in 12 separate requests. Two items intentionally target the observed failures and ten are fixed comparison items. No answer labels, pilot code or reports enter the prompt. This is a targeted adjudication exercise, not a representative accuracy estimate or a new code generation study.
 
-On the host running Ollama, from the checkout, use your installed local tag and a new output file.
+### Packaged run for an independent model
+
+Use a fresh, clean checkout on the Ollama host. Keep the virtual environment under `.venv` and the data under `local/`. Install the requirements and run the tests as shown in [Quick start](README.md#quick-start). Use the recorded inputs if already present, or fetch them once.
+
+```sh
+python -m validation.fetch local/fr1_desk
+python -m validation.review local/fr1_desk
+```
+
+The runner prefers `qwen38-codex:latest`, then `qwen3.8:27b-q4_K_M`, then a single available local Qwen. Use `--model TAG` to pin another exact installed tag. It verifies the full TUM replay, checks the 12 answers using decimal arithmetic, then sends 12 separate prompts to loopback Ollama. Only the question and response schema reach the model. The first answer counts, including invalid JSON as incorrect. A failed request stops the run. Preserve partial records and report interrupted attempts. The runner refuses to overwrite an existing review directory.
+
+The private file `local/qwen-review/VeriSLAM_Qwen.zip` contains `summary.json`, `responses.jsonl` and `tum_replay.json`. Report the two groups separately and retain the printed ZIP checksum. Do not commit the ZIP. A different model answers the questions, but the items were selected after seeing the errors. The review does not assess whether Qwen can generate a correct matcher.
+
+### Raw JSONL only
+
+For a separate raw run, use your installed local tag and a new output file. Skip this if you used the packaged run.
 
 ```sh
 python -m validation.qwen local/fr1_desk --model qwen38-codex:latest --output local/qwen.jsonl
