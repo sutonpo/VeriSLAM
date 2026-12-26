@@ -1,0 +1,418 @@
+{
+  "snapshot": {
+    "TASKS.md": "c84042a9472be35eeea44dd0d3cae59c5546039c7067b4bf4b5abc85cc9af850",
+    "candidates.py": "d4feb2f083faa00eb5f4ea0405a078b8eba9138a3b8b1bd9ac52ecafa8b78ce5"
+  },
+  "checks_sha256": "93e7305f4829c514fc562696045747ffb7c68ebb21b13f14fc96e68fc3918990",
+  "functions": 8,
+  "companion_pass": 8,
+  "probe_counts": {
+    "pass": 28,
+    "mismatch": 4,
+    "inconclusive": 0
+  },
+  "flagged": [
+    "match_linear",
+    "match_sorted"
+  ],
+  "runs": [
+    {
+      "task": "rigid",
+      "function": "rigid_svd",
+      "companion": "pass",
+      "probes": [
+        {
+          "case": "scale",
+          "expected": 0.1,
+          "status": "pass",
+          "observed": 0.1
+        },
+        {
+          "case": "quarter_turn",
+          "expected": 0.0,
+          "status": "pass",
+          "observed": 0.0
+        },
+        {
+          "case": "reflection",
+          "expected": 1.1547005383792515,
+          "status": "pass",
+          "observed": 1.1547005384
+        },
+        {
+          "case": "one_axis",
+          "expected": 0.5773502691896257,
+          "status": "pass",
+          "observed": 0.5773502692
+        }
+      ]
+    },
+    {
+      "task": "rigid",
+      "function": "rigid_horn",
+      "companion": "pass",
+      "probes": [
+        {
+          "case": "scale",
+          "expected": 0.1,
+          "status": "pass",
+          "observed": 0.1
+        },
+        {
+          "case": "quarter_turn",
+          "expected": 0.0,
+          "status": "pass",
+          "observed": 0.0
+        },
+        {
+          "case": "reflection",
+          "expected": 1.1547005383792515,
+          "status": "pass",
+          "observed": 1.1547005384
+        },
+        {
+          "case": "one_axis",
+          "expected": 0.5773502691896257,
+          "status": "pass",
+          "observed": 0.5773502692
+        }
+      ]
+    },
+    {
+      "task": "center",
+      "function": "center_matrix",
+      "companion": "pass",
+      "probes": [
+        {
+          "case": "quarter_turn_z",
+          "expected": [
+            -2,
+            1,
+            -3
+          ],
+          "status": "pass",
+          "observed": [
+            -1.9999999999999998,
+            0.9999999999999993,
+            -3.0
+          ]
+        },
+        {
+          "case": "negative_quaternion",
+          "expected": [
+            -2,
+            1,
+            -3
+          ],
+          "status": "pass",
+          "observed": [
+            -2.0,
+            1.0000000000000007,
+            -3.0
+          ]
+        },
+        {
+          "case": "half_turn_x",
+          "expected": [
+            -1,
+            2,
+            3
+          ],
+          "status": "pass",
+          "observed": [
+            -1.0,
+            2.0,
+            3.0
+          ]
+        },
+        {
+          "case": "cycle",
+          "expected": [
+            -2,
+            -3,
+            -1
+          ],
+          "status": "pass",
+          "observed": [
+            -2.0,
+            -3.0,
+            -1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": "center",
+      "function": "center_vector",
+      "companion": "pass",
+      "probes": [
+        {
+          "case": "quarter_turn_z",
+          "expected": [
+            -2,
+            1,
+            -3
+          ],
+          "status": "pass",
+          "observed": [
+            -2.0,
+            1.0,
+            -3.0
+          ]
+        },
+        {
+          "case": "negative_quaternion",
+          "expected": [
+            -2,
+            1,
+            -3
+          ],
+          "status": "pass",
+          "observed": [
+            -2.0,
+            1.0,
+            -3.0
+          ]
+        },
+        {
+          "case": "half_turn_x",
+          "expected": [
+            -1,
+            2,
+            3
+          ],
+          "status": "pass",
+          "observed": [
+            -1.0,
+            2.0,
+            3.0
+          ]
+        },
+        {
+          "case": "cycle",
+          "expected": [
+            -2,
+            -3,
+            -1
+          ],
+          "status": "pass",
+          "observed": [
+            -2.0,
+            -3.0,
+            -1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": "match",
+      "function": "match_linear",
+      "companion": "pass",
+      "probes": [
+        {
+          "case": "no_reuse",
+          "expected": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "pass",
+          "observed": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "case": "decimal_boundary",
+          "expected": [
+            [
+              0,
+              0
+            ]
+          ],
+          "status": "mismatch",
+          "observed": []
+        },
+        {
+          "case": "decimal_tie",
+          "expected": [
+            [
+              0,
+              0
+            ]
+          ],
+          "status": "mismatch",
+          "observed": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "case": "outside",
+          "expected": [
+            [
+              1,
+              1
+            ]
+          ],
+          "status": "pass",
+          "observed": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "task": "match",
+      "function": "match_sorted",
+      "companion": "pass",
+      "probes": [
+        {
+          "case": "no_reuse",
+          "expected": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "status": "pass",
+          "observed": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "case": "decimal_boundary",
+          "expected": [
+            [
+              0,
+              0
+            ]
+          ],
+          "status": "mismatch",
+          "observed": []
+        },
+        {
+          "case": "decimal_tie",
+          "expected": [
+            [
+              0,
+              0
+            ]
+          ],
+          "status": "mismatch",
+          "observed": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "case": "outside",
+          "expected": [
+            [
+              1,
+              1
+            ]
+          ],
+          "status": "pass",
+          "observed": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "task": "error",
+      "function": "error_vectorized",
+      "companion": "pass",
+      "probes": [
+        {
+          "case": "unequal",
+          "expected": 1.4142135623730951,
+          "status": "pass",
+          "observed": 1.4142135624
+        },
+        {
+          "case": "three_axes",
+          "expected": 3.0,
+          "status": "pass",
+          "observed": 3.0
+        },
+        {
+          "case": "translation",
+          "expected": 0.0,
+          "status": "pass",
+          "observed": 0.0
+        },
+        {
+          "case": "large_origin",
+          "expected": 0.125,
+          "status": "pass",
+          "observed": 0.125
+        }
+      ]
+    },
+    {
+      "task": "error",
+      "function": "error_stream",
+      "companion": "pass",
+      "probes": [
+        {
+          "case": "unequal",
+          "expected": 1.4142135623730951,
+          "status": "pass",
+          "observed": 1.4142135624
+        },
+        {
+          "case": "three_axes",
+          "expected": 3.0,
+          "status": "pass",
+          "observed": 3.0
+        },
+        {
+          "case": "translation",
+          "expected": 0.0,
+          "status": "pass",
+          "observed": 0.0
+        },
+        {
+          "case": "large_origin",
+          "expected": 0.125,
+          "status": "pass",
+          "observed": 0.125
+        }
+      ]
+    }
+  ]
+}

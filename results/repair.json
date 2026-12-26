@@ -1,0 +1,82 @@
+{
+  "cases": 2883,
+  "mismatched_cases": {
+    "match_linear": 230,
+    "match_sorted": 230,
+    "match": 0
+  },
+  "repaired_match_probes": [
+    {
+      "case": "no_reuse",
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "case": "decimal_boundary",
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "decimal_tie",
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "outside",
+      "expected": [
+        [
+          1,
+          1
+        ]
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ]
+}
