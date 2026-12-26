@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verislam"
+version = "0.2.0"
+description = "Reproducible checks for SLAM trajectory evaluation code"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.26.4,<3"]
+
+[project.scripts]
+verislam = "verislam.__main__:main"
+
+[tool.setuptools]
+packages = ["verislam"]
